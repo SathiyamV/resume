@@ -1,7 +1,7 @@
 name: Sathiya Sundaram V
 short: Sathiya
-role: Cloud & AI Engineer
-tagline: DevOps · SRE · RAG systems
+role: Software Engineer
+tagline: DevOps · Cloud · Agentic AI
 location: Virudhunagar, India
 timezone: Asia/Kolkata
 employer: Accenture
@@ -9,37 +9,35 @@ career_start: 2024-07-01
 email: sathiyasundaram03@gmail.com
 github: SathiyamV
 linkedin: sathiyasundaramv
-open_to_work: false   # true shows a green "open to new roles" badge
+open_to_work: true
 summary: >
-  I keep production systems healthy and build the automation and AI tooling that
-  stops the same problem from coming back. At Accenture I run SRE for enterprise
-  SAP Business ByDesign environments, ship cloud infrastructure as code, and build
-  RAG assistants that answer from 54,000+ chunks of SAP documentation in seconds.
-
+  I enjoy figuring out how systems work, why they fail, and what else they can become.
+  My background is in enterprise production support, with cloud engineering and hands-on
+  projects spanning infrastructure automation, containerized applications and agentic AI.
+  From repurposing a smartphone into a Linux homelab to building full-stack and RAG
+  applications, I turn technical curiosity into working experiments.
 metrics:
   - value: "500+"
     label: production incidents resolved
-  - value: "100%"
-    label: SLA compliance, zero critical breaches
   - value: "20+"
-    label: API endpoints tuned from minutes to seconds
-  - value: "50+"
-    label: knowledge-base articles written
-
+    label: REST/SOAP integrations troubleshot
+  - value: "54k+"
+    label: document chunks in RAG project
+  - value: "8"
+    label: professional certifications
 skills:
-  - group: Cloud
-    items: [AWS Lambda, EC2, ECS, S3, RDS, DynamoDB, API Gateway, SQS, SNS, CloudWatch, CloudFormation, IAM, GCP Compute Engine, GKE, Cloud SQL, Cloud Storage]
+  - group: Development & AI
+    items: [Java, Node.js, TypeScript, React, Express.js, Spring Boot, REST / SOAP, Agentic AI, Multi-agent systems, RAG, Claude, Google ADK]
+  - group: Google Cloud
+    items: [Cloud Run, Compute Engine, Cloud Storage, BigQuery, Cloud Spanner, IAM, Secret Manager, Cloud KMS, Apigee, Vertex AI, Dialogflow CX]
+  - group: AWS
+    items: [EC2, ECS, Lambda, S3, RDS, VPC, ALB, CloudWatch, SNS, CloudFormation]
   - group: DevOps & IaC
-    items: [Docker, Kubernetes, GitHub Actions, Terraform, Git, Linux]
-  - group: Observability
-    items: [Grafana, Prometheus, GCP Observability, Apigee, CloudTrail]
-  - group: Languages & Frameworks
-    items: [Node.js, Java, JavaScript, Express.js, Spring Boot, Microservices, REST / SOAP]
+    items: [Terraform, GitHub Actions, Git, YAML, CI/CD, Docker, Kubernetes, k3s, Linux, Bash, systemd, cgroups]
+  - group: Observability & Reliability
+    items: [Cloud Monitoring, Cloud Logging, Prometheus, Grafana, Node Exporter, Incident management, Root cause analysis]
   - group: Data
-    items: [MongoDB, PostgreSQL, MySQL, DynamoDB, BigQuery, Cloud Spanner]
-  - group: AI
-    items: [LangChain, OpenAI GPT-4o-mini, RAG pipelines, Vertex AI, Gemini, Dialogflow CX, Google ADK]
-
+    items: [MongoDB, PostgreSQL, MySQL, SQL, BigQuery, Cloud Spanner]
 education:
   degree: B.Sc Computer Science
   school: Sri Krishna Adithya College of Arts and Science, Coimbatore

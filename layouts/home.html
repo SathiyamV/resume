@@ -7,8 +7,8 @@
   <div class="wrap bar-in">
     <a class="mark" href="#top" aria-label="Back to top">ss<span>v</span></a>
     <nav class="nav" aria-label="Sections">
-      <a href="#work">Work</a>
       <a href="#projects">Projects</a>
+      <a href="#work">Work</a>
       <a href="#certs">Certs</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -66,31 +66,9 @@
     </ul>
   </section>
 
-  <!-- Experience -->
-  <section id="work" class="wrap section">
-    <div class="sec-head"><span class="idx mono">01</span><h2>Experience</h2><span class="rule"></span></div>
-    {{- range hugo.Data.experience }}
-    <article class="job">
-      <div class="job-side">
-        <h3>{{ .company }}</h3>
-        <p class="job-title">{{ .title }}</p>
-        <p class="mono muted">{{ .period }}{{ if .current }} <span class="live-tag">now</span>{{ end }}</p>
-      </div>
-      <div class="job-log">
-        {{- range .groups }}
-        <div class="log-group reveal">
-          <span class="tag mono">{{ .tag }}</span>
-          <ul>{{ range .points }}<li>{{ . }}</li>{{ end }}</ul>
-        </div>
-        {{- end }}
-      </div>
-    </article>
-    {{- end }}
-  </section>
-
   <!-- Projects -->
   <section id="projects" class="wrap section">
-    <div class="sec-head"><span class="idx mono">02</span><h2>Projects</h2><span class="rule"></span></div>
+    <div class="sec-head"><span class="idx mono">01</span><h2>Projects</h2><span class="rule"></span></div>
     <div class="projects">
       {{- range $i, $_ := hugo.Data.projects }}
       <article class="project reveal{{ if eq $i 0 }} featured{{ end }}">
@@ -126,6 +104,28 @@
     </div>
   </section>
 
+  <!-- Experience -->
+  <section id="work" class="wrap section">
+    <div class="sec-head"><span class="idx mono">02</span><h2>Experience</h2><span class="rule"></span></div>
+    {{- range hugo.Data.experience }}
+    <article class="job">
+      <div class="job-side">
+        <h3>{{ .company }}</h3>
+        <p class="job-title">{{ .title }}</p>
+        <p class="mono muted">{{ .period }}{{ if .current }} <span class="live-tag">now</span>{{ end }}</p>
+      </div>
+      <div class="job-log">
+        {{- range .groups }}
+        <div class="log-group reveal">
+          <span class="tag mono">{{ .tag }}</span>
+          <ul>{{ range .points }}<li>{{ . }}</li>{{ end }}</ul>
+        </div>
+        {{- end }}
+      </div>
+    </article>
+    {{- end }}
+  </section>
+
   <!-- Certifications -->
   <section id="certs" class="wrap section">
     <div class="sec-head"><span class="idx mono">03</span><h2>Certifications</h2><span class="rule"></span></div>
@@ -134,7 +134,8 @@
       <li class="cert reveal" data-issuer="{{ .issuer | urlize }}">
         <span class="mono issuer">{{ .issuer }}</span>
         <strong>{{ .name }}</strong>
-        <span class="mono muted">{{ .date }}</span>
+        {{ with .date }}<span class="mono muted">{{ . }}</span>{{ end }}
+        {{ with .url }}<a class="link" href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="Verify certification">Verify credential {{ partial "icon.html" "arrow" }}</a>{{ end }}
       </li>
       {{- end }}
     </ul>
@@ -188,7 +189,7 @@
   <!-- Contact -->
   <section id="contact" class="wrap contact">
     <p class="mono"><span class="idx-c">07</span> <span class="muted">/ contact</span></p>
-    <h2>Got a system that pages you at 3 a.m.?<br><span>Let's talk.</span></h2>
+    <h2>Have a difficult engineering problem?<br><span>Let's talk.</span></h2>
     <div class="contact-row">
       <a class="email" href="mailto:{{ $p.email }}">{{ $p.email }}</a>
       <button class="btn btn-icon copy" type="button" data-copy="{{ $p.email }}" aria-label="Copy email address">{{ partial "icon.html" "copy" }}</button>

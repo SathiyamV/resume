@@ -1,52 +1,104 @@
-- name: SAP ByDesign AI Assistant
-  kind: RAG chatbot
-  status: Code going public soon
-  status_kind: soon
-  summary: >
-    A production RAG assistant for SAP Business ByDesign. Two specialist agents — General ByD and
-    Logistics / SCM — answer from 54,000+ chunks of SAP documentation, stream replies in real time,
-    and can read screenshots and freshly uploaded PDF / DOCX files.
-  flow: [SAP docs · 54k chunks, Retriever, Agent router, GPT-4o-mini, Streamed answer]
-  highlights:
-    - Two-agent architecture with routing by question domain
-    - Multi-turn memory and real-time streaming responses
-    - Live PDF / DOCX ingestion and GPT-4o-mini vision for screenshots
-    - Enterprise security controls
-  stack: [Node.js, Express, LangChain, OpenAI GPT-4o-mini, RAG]
-  links: []
-
-- name: Contact Manager
-  kind: Full-stack app
-  status: Live
+- name: From smartphone to Kubernetes node
+  kind: Systems engineering · Homelab
+  status: Tested on Redmi Note 8 Pro
   status_kind: live
   summary: >
-    A MERN contact manager with JWT authentication, REST APIs and MongoDB text search,
-    containerised with Docker and shipped through a GitHub Actions pipeline to Render.
-  flow: [React, Express REST · JWT, MongoDB Atlas]
-  pipeline: [git push, GitHub Actions, Docker image, Render]
+    Can a phone become a useful Linux server? Rebuilt the Ubuntu Touch kernel configuration
+    for Docker and k3s on an Android device, while preserving vendor hardware compatibility.
+    Published the configuration, build recipe, install scripts and rollback instructions.
+  flow: [Redmi Note 8 Pro, Ubuntu Touch, Kernel config · cgroup v1, Docker · k3s, Self-hosted services]
   highlights:
-    - JWT auth with protected routes and per-user data
-    - MongoDB text-search indexing
-    - Dockerised frontend and backend, CI/CD with automated tests
-  stack: [MongoDB, Express, React, Node.js, Docker, GitHub Actions]
-  note: Free-tier hosting — the first request can take ~50 s to wake the server.
+    - Enabled POSIX message queues, cgroup controllers and required networking options without changing kernel source.
+    - Checked vendor-module structure compatibility and retained working Wi-Fi, modem and battery reporting.
+    - Used persistent bind mounts to work around the read-only root filesystem; documented stock boot-image rollback.
+    - Tested on one device; this is an experimental homelab, not a production cluster.
+  stack: [Ubuntu Touch, Linux 4.14, Docker, k3s, cgroups, Bash]
   links:
-    - label: Live demo
-      url: https://contact-frontend-71hj.onrender.com
+    - label: Kernel configuration and build recipe
+      url: https://github.com/SathiyamV/ubuntu-touch-begonia-docker-k3s
+    - label: Homelab notes
+      url: https://github.com/SathiyamV/pocket-dc
+
+- name: SAP ByDesign AI Assistant
+  kind: Multi-agent RAG application
+  status: Private implementation
+  status_kind: private
+  summary: >
+    An AI assistant developed to explore faster retrieval of technical knowledge for enterprise
+    support. Two specialist agents route questions by domain and retrieve relevant passages
+    from a corpus of 54,000+ document chunks, with streaming responses.
+  flow: [Question, Agent router, Retriever, Claude Haiku, Streamed answer]
+  highlights:
+    - Two-agent architecture and domain-specific routing.
+    - Retrieval-augmented responses from technical documentation.
+    - Streaming responses for a more responsive user experience.
+  stack: [Node.js, Express, Claude Haiku, RAG]
+  note: Implementation and enterprise data are not shared publicly.
+  links: []
+
+- name: Full-Stack Contact Manager
+  kind: Full-stack application
+  status: Source available
+  status_kind: live
+  summary: >
+    MERN contact management application with JWT-authenticated APIs, contact search,
+    account-specific contact lists and separate Dockerized frontend and backend.
+  flow: [React UI, Express API · JWT, MongoDB]
+  highlights:
+    - JWT verification middleware and authenticated routes.
+    - Contact ownership checks on updates and deletes.
+    - MongoDB text index on name, email and phone fields.
+    - Separate frontend and backend Dockerfiles and Compose configuration.
+  stack: [MongoDB, Express, React, Node.js, JWT, Docker Compose]
+  note: The hosted demo may be unavailable or slow to wake. Review the source for implementation details.
+  links:
     - label: Source
       url: https://github.com/SathiyamV/Contact-Manager-App-Fullstack
 
-- name: Multi-agent Contact Centre
-  kind: Client work · Accenture
-  status: Private
+- name: Heavy Vehicle Insurance Management System
+  kind: Business software · Data migration
+  status: Private project
   status_kind: private
   summary: >
-    Voice IVR and chat agents that triage customer issues across 13 categories — billing,
-    troubleshooting, knowledge and escalation — built on Google's agent stack.
-  flow: [Caller / chat, Dialogflow CX, ADK agents, Vertex AI · Gemini, BigQuery]
+    Built an insurance management application for a friend's heavy vehicle insurance business
+    and migrated existing data into the new system.
+  flow: [Existing business data, Data migration, Insurance application]
   highlights:
-    - Gemini 2.5 → 3.1 Flash Lite migration for faster live replies
-    - Cloud Spanner knowledge base, BigQuery conversation analytics
-    - GitHub → Dialogflow CX deployment pipeline
-  stack: [Dialogflow CX, Google ADK, Vertex AI, Gemini, BigQuery, Spanner]
+    - Translated a real business requirement into a software solution.
+    - Migrated existing records into the application.
+  stack: []
+  note: Business records and implementation details are private.
+  links: []
+
+- name: Multi-agent Contact Centre
+  kind: Cloud & AI project training
+  status: Architecture exposure
+  status_kind: private
+  summary: >
+    Explored a telecommunications contact-centre architecture using Dialogflow CX,
+    Google ADK and Vertex AI, including routing for 13 categories, deployment
+    workflows and cloud observability.
+  flow: [Caller / chat, Dialogflow CX, ADK agents, Vertex AI, BigQuery]
+  highlights:
+    - Multi-agent routing, IVR integration and conversational AI architecture.
+    - Cloud Spanner knowledge data and BigQuery conversation analytics.
+    - Exposure to environment promotion and deployment workflows.
+  stack: [Dialogflow CX, Google ADK, Vertex AI, BigQuery, Cloud Spanner]
+  links: []
+
+- name: AI-assisted Incident Investigation
+  kind: Research direction · Proposed idea
+  status: Concept
+  status_kind: soon
+  summary: >
+    What if production incidents could investigate themselves? An idea for correlating alerts,
+    logs, metrics, deployment changes and historical runbooks to propose evidence-backed
+    root-cause hypotheses and remediation for human review.
+  flow: [Alert, Evidence collection, Hypothesis generation, Human review]
+  highlights:
+    - Read-only evidence gathering before recommending actions.
+    - Cite source evidence and report uncertainty rather than guessing.
+    - Require explicit human approval before infrastructure changes.
+  stack: [Agentic AI, Observability, RAG, SRE]
+  note: Proposed concept, not a completed implementation.
   links: []
