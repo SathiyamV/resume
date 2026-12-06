@@ -1,15 +1,30 @@
-- name: Developer – Associate
-  issuer: AWS
-  date: Apr 2026
-- name: Azure Developer Associate (AZ-204)
-  issuer: Microsoft
-  date: Jun 2026
-- name: Generative AI Developer
-  issuer: SAP
-  date: Jun 2026
+- name: Claude Certified Architect – Professional
+  issuer: Anthropic
+  date: Dec 2026
+  url: https://www.credly.com/badges/9f0f6b69-cdc6-4a08-b8d9-7b751206c609/public_url
+- name: Claude Certified Developer – Foundations
+  issuer: Anthropic
+  date: Dec 2026
+  url: https://www.credly.com/badges/03bb2fe7-ecd5-40fd-8893-9a82226c7811/public_url
 - name: Associate Cloud Engineer
   issuer: Google Cloud
   date: May 2025
+  url: https://www.credly.com/badges/bc34c4a5-0767-4129-9730-c0e82b1074a5/public_url
+- name: Developer – Associate
+  issuer: AWS
+  date: Apr 2026
+  url: https://www.credly.com/badges/5634bd2e-e25a-4ddf-831e-f2be88e08eda/public_url
+- name: Azure Developer Associate (AZ-204)
+  issuer: Microsoft
+  date: Jun 2026
+  url: https://learn.microsoft.com/api/credentials/share/en-us/SathiyaSundaram-0887/7D71EC5161DEED7B?sharingId=87512CE732FD3E6E
 - name: Cloud Practitioner
   issuer: AWS
-  date: Dec 2024
+  url: https://www.credly.com/badges/ed82bd86-a747-48a2-a457-632366a29355/public_url
+- name: Generative AI Developer
+  issuer: SAP
+  date: Jun 2026
+  url: https://www.credly.com/badges/267e9f0e-5e14-449e-b47b-51f0722400fe/public_url
+- name: Reinvention with Agentic AI
+  issuer: Accenture
+  url: https://www.credly.com/badges/b6b6ab8d-4374-49f6-b373-71134b62b852/public_url

@@ -377,3 +377,8 @@ ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
   .dot { animation: none; }
 }
 .idx-c { color: var(--accent); }
+
+/* Credential verification links */
+.cert[data-issuer="anthropic"] { --brand: #c87950; }
+.cert[data-issuer="accenture"] { --brand: #a76df5; }
+.cert .link { font-size: .8rem; align-self: start; }
